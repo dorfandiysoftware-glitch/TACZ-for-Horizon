@@ -1,0 +1,17 @@
+[package]
+name = "tacz_horizon"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "TACZ-style guns for Horizon (Minecraft in Rust)"
+license = "GPL-3.0-or-later"
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+# Pinned for local type-checking; real builds go through `cargo horizon-mod` and its SDK pin.
+horizon-mod-api = { git = "https://github.com/KubePixel/horizon", rev = "ea5c9c1c9b4bd2867cfa638c4ccf06d318cce90c" }
+
+# A mod is its own project, not a member of the game's workspace.
+[workspace]

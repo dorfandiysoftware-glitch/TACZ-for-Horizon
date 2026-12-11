@@ -1,0 +1,7 @@
+id = "tacz_horizon"
+name = "TACZ for Horizon"
+version = "0.1.0"
+description = "TACZ-style guns for Horizon. Stage 1: one hitscan pistol."
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
